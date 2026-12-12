@@ -27,5 +27,10 @@ class KuronimeProviderPlugin : Plugin() {
         registerExtractorAPI(Acefile())
         registerExtractorAPI(Mp4Upload())
         registerExtractorAPI(Mediafire())
+        registerExtractorAPI(PlayMogo())
     }
+}
+
+class PlayMogo : DoodLaExtractor() {
+    override var mainUrl = "https://playmogo.com"
 }
