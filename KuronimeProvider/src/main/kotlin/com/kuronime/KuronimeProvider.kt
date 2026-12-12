@@ -84,13 +84,17 @@ class KuronimeProvider : MainAPI() {
 
     private fun getProperAnimeLink(uri: String, baseUrl: String): String {
         if (uri.contains("/anime/")) return uri
-        
+
         val slug = uri.trimEnd('/').substringAfterLast("/")
         val title = when {
-            slug.contains("-episode") && !slug.contains("-movie") -> 
-                Regex("nonton-(.+)-episode").find(slug)?.groupValues?.get(1) ?: slug
-            slug.contains("-movie") -> 
-                Regex("nonton-(.+)-movie").find(slug)?.groupValues?.get(1) ?: slug
+            slug.contains("-episode", true) && !slug.contains("-movie", true) ->
+                Regex("(.+)-episode-\\d+").find(slug)?.groupValues?.get(1)
+                    ?: Regex("nonton-(.+)-episode").find(slug)?.groupValues?.get(1)
+                    ?: slug
+            slug.contains("-movie", true) ->
+                Regex("(.+)-movie-\\d+").find(slug)?.groupValues?.get(1)
+                    ?: Regex("nonton-(.+)-movie").find(slug)?.groupValues?.get(1)
+                    ?: slug
             else -> slug
         }
 
