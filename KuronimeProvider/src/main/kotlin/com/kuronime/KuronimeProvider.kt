@@ -269,7 +269,7 @@ class KuronimeProvider : MainAPI() {
         val id = scriptData.substringAfter("_0xa100d42aa = \"").substringBefore("\";")
 
         val servers = app.post(
-            "$animekuUrl/api/v9/sources", requestBody = """{"id":"$id"}""".toRequestBody(
+            "$currentBaseUrl/api/v9/sources", requestBody = """{"id":"$id"}""".toRequestBody(
                 RequestBodyTypes.JSON.toMediaTypeOrNull()
             ), referer = "$currentBaseUrl/"
         ).parsedSafe<Servers>()
@@ -287,8 +287,8 @@ class KuronimeProvider : MainAPI() {
                 M3u8Helper.generateM3u8(
                     this.name,
                     source ?: return@runAllAsync,
-                    "$animekuUrl/",
-                    headers = mapOf("Origin" to animekuUrl)
+                    "$currentBaseUrl/",
+                    headers = mapOf("Origin" to currentBaseUrl)
                 ).forEach(callback)
             },
             {
