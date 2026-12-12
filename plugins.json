@@ -306,16 +306,15 @@
         "url": "https://raw.githubusercontent.com/Glicth07/TestRepo/builds/KlikxxiProvider.cs3",
         "name": "KlikxxiProvider"
     },
-    {
-        "iconUrl": "https://play-lh.googleusercontent.com/EFMkS1T-8txjLFIl9QxjcTRLa7a7Muv08C04b7ongYgodoY_b2T3GpxzGAQEx-eitfQ=w256",
-        "fileHash": "sha256-523ba8abec4dbdaf192d0ec82712463e728d959d07822c632407f5c5f4f16632",
+    {    "iconUrl": "https://play-lh.googleusercontent.com/EFMkS1T-8txjLFIl9QxjcTRLa7a7Muv08C04b7ongYgodoY_b2T3GpxzGAQEx-eitfQ=w256",
+        "fileHash": "sha256-39a675bdafbf8eb8028c43327f47400bbfa05ab8d41ed598cac93de9c85b1225",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Glicth07/TestRepo",
-        "fileSize": 37730,
+        "fileSize": 39116,
         "status": 1,
         "language": "id",
         "authors": [
-            "Miku"
+            "Glicth07"
         ],
         "tvTypes": [
             "AnimeMovie",
