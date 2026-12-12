@@ -310,7 +310,7 @@
         "fileHash": "sha256-39a675bdafbf8eb8028c43327f47400bbfa05ab8d41ed598cac93de9c85b1225",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Glicth07/TestRepo",
-        "fileSize": 39116,
+        "fileSize": 30500,
         "status": 1,
         "language": "id",
         "authors": [
@@ -321,7 +321,7 @@
             "Anime",
             "OVA"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "KuronimeProvider",
         "description": "Kuronime \u2014 Streaming Anime Subtitle Indonesia",
         "url": "https://raw.githubusercontent.com/Glicth07/TestRepo/builds/KuronimeProvider.cs3",
